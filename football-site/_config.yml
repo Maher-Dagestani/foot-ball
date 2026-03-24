@@ -1,0 +1,22 @@
+title: "The Beautiful Game"
+description: "A journey through the world of football"
+theme: minima
+
+minima:
+  skin: classic
+
+# Custom header navigation
+header_pages:
+  - index.md
+  - stats.md
+
+plugins:
+  - jekyll-feed
+
+# Author info (shown in footer)
+author:
+  name: "Football Fan"
+
+# Custom CSS override via sass
+sass:
+  style: compressed
