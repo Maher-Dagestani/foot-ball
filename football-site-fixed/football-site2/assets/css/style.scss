@@ -1,0 +1,159 @@
+---
+---
+
+/* ── Earthy Greens & Browns + Serif — Primer theme overrides ── */
+
+:root {
+  --green-dark:  #3b5323;
+  --green-mid:   #5a7a3a;
+  --green-light: #8aab5c;
+  --brown-dark:  #4a2f1a;
+  --brown-mid:   #7a5230;
+  --cream:       #f5f0e8;
+  --text-dark:   #2c1f0e;
+  --accent:      #c8832a;
+}
+
+body {
+  font-family: 'Georgia', 'Times New Roman', serif !important;
+  background-color: var(--cream) !important;
+  color: var(--text-dark) !important;
+  line-height: 1.8;
+}
+
+/* ── Header ── */
+.Header {
+  background-color: var(--green-dark) !important;
+  border-bottom: 4px solid var(--brown-mid) !important;
+}
+
+.Header-link {
+  color: var(--cream) !important;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* ── Page container ── */
+.container-lg,
+.markdown-body {
+  background-color: var(--cream) !important;
+  color: var(--text-dark) !important;
+  font-family: 'Georgia', serif !important;
+}
+
+/* ── Headings ── */
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3 {
+  color: var(--green-dark) !important;
+  font-family: 'Georgia', serif !important;
+  border-bottom: 2px solid var(--green-light) !important;
+  padding-bottom: 0.3rem;
+}
+
+/* ── Links ── */
+.markdown-body a {
+  color: var(--brown-mid) !important;
+}
+.markdown-body a:hover {
+  color: var(--accent) !important;
+}
+
+/* ── Hero banner ── */
+.hero-banner {
+  background: linear-gradient(135deg, var(--green-dark) 0%, var(--brown-dark) 100%);
+  color: var(--cream);
+  padding: 2.5rem 2rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.hero-banner h1 {
+  color: var(--cream) !important;
+  border: none !important;
+  font-size: 2.2rem;
+}
+
+.hero-banner p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* ── Image row ── */
+.img-row {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 1.5rem 0;
+}
+
+.img-row img {
+  border-radius: 8px;
+  border: 3px solid var(--green-light);
+  max-width: 240px;
+  width: 100%;
+  object-fit: cover;
+  height: 170px;
+}
+
+/* ── CTA Button ── */
+.cta-btn {
+  display: inline-block;
+  background-color: var(--green-dark);
+  color: var(--cream) !important;
+  padding: 0.8rem 2rem;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-decoration: none !important;
+  margin-top: 1.5rem;
+  border: 2px solid var(--accent);
+  transition: background 0.2s;
+}
+
+.cta-btn:hover {
+  background-color: var(--brown-mid);
+  color: var(--cream) !important;
+}
+
+/* ── Tables ── */
+.markdown-body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  font-size: 0.95rem;
+  background-color: var(--cream) !important;
+}
+
+.markdown-body th {
+  background-color: var(--green-dark) !important;
+  color: var(--cream) !important;
+  padding: 0.7rem 1rem;
+  text-align: left;
+}
+
+.markdown-body td {
+  padding: 0.6rem 1rem;
+  border-bottom: 1px solid #d6cbb8;
+  color: var(--text-dark) !important;
+}
+
+.markdown-body tr:nth-child(even) td {
+  background-color: #ede8de !important;
+}
+
+/* ── Footer ── */
+.footer {
+  background-color: var(--brown-dark) !important;
+  color: var(--cream) !important;
+  border-top: 4px solid var(--green-mid);
+}
+
+/* ── Mobile ── */
+@media (max-width: 600px) {
+  .hero-banner h1 { font-size: 1.5rem; }
+  .img-row img    { height: 130px; }
+  .cta-btn        { width: 100%; text-align: center; display: block; }
+}

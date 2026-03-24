@@ -1,0 +1,9 @@
+title: "The Beautiful Game"
+description: "A journey through the world of football"
+theme: jekyll-theme-primer
+
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-default-layout
+  - jekyll-titles-from-headings
